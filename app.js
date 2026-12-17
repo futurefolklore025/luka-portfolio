@@ -39,7 +39,7 @@ Object.assign(imageSizes,{"mammii-colour-1":[3277,4096],"mammii-colour-2":[3277,
 Object.assign(imageSizes,Object.fromEntries([1,2,3,4,5].map(i=>[`mammii-opening-${i}`,[1800,2250]])));
 imageSizes["mammii-treatment-mobile-adapted"]=[1125,2751];
 Object.assign(imageSizes,{'one618-gallery':[1000,1250],'one618-tripod':[1600,2000],'one618-poster':[960,1200],'thumb-one618':[1600,1000],'thumb-one618-800':[800,500]});
-const imagePath = key => key.startsWith('one618-')?`trial-media/one618/${key.slice(7)}.webp`:key.startsWith('thumb-one618')?`trial-media/one618/${key.endsWith('-800')?'thumb-800':'thumb'}.webp`:key==='thumb-supplement-new-photo'?'trial-media/thumb-supplement-clean-strip.webp':key==='thumb-supplement-new-photo-800'?'trial-media/thumb-supplement-clean-strip-800.webp':`assets/${key}.${key==='thumb-vogue-summer-hq'||key.startsWith('vogue-summer-')?'webp':key.endsWith('-hq')?'jpg':'webp'}`;
+const imagePath = key => key.startsWith('one618-')?`trial-media/one618/${key.slice(7)}.webp`:key.startsWith('thumb-one618')?`trial-media/one618/${key.endsWith('-800')?'thumb-800':'thumb'}.webp`:`assets/${key}.${key==='thumb-vogue-summer-hq'||key.startsWith('vogue-summer-')?'webp':key.endsWith('-hq')?'jpg':'webp'}`;
 const img = (key, alt, attrs = '') => {const [w,h]=imageSizes[key]||[1500,2000];return `<img src="${imagePath(key)}?v=44" width="${w}" height="${h}" alt="${alt}" ${attrs}>`;};
 let lastRoute = '', observer, mediaObserver, frame = 0, disposeRise, disposeScroll, disposeCaptions, disposeReferenceIndex;
 const external = (url, label, cls = 'text-link') => `<a class="${cls}" href="${url}" target="_blank" rel="noopener">${label}</a>`;
@@ -51,24 +51,18 @@ function contact(){return `<section class="contact" id="contact"><p class="eyebr
 imageSizes["thumb-skyn-hand"]=[2000,1250];imageSizes["thumb-culture-red"]=[1467,917];
 imageSizes["thumb-supplement-matches"]=[916,880];
 imageSizes["thumb-pet-pak-screen"]=[1600,1000];
-imageSizes["thumb-supplement-waiting"]=[1080,1350];
-imageSizes["thumb-supplement-landscape"]=[1600,1000];
-imageSizes["thumb-supplement-photo-outline"]=[1600,1000];
-imageSizes["thumb-supplement-original-diptych"]=[1600,1000];
-imageSizes["thumb-supplement-diptych-clean"]=[1600,1000];
-imageSizes["thumb-supplement-crespo-outline"]=[1600,1000];
-imageSizes["thumb-supplement-new-photo"]=[2560,1600];
+imageSizes["thumb-supplement-legs"]=[1080,675];
 Object.assign(imageSizes,{"supplement-final-poster-names": [1389, 1740], "supplement-final-poster-blue": [1389, 1740]});
 Object.assign(imageSizes,{"supplement-final-lollipop": [1405, 903], "supplement-final-lift": [2096, 2619], "supplement-final-matchbox": [2096, 2619]});
 Object.assign(imageSizes,{"supplement-palette-final":[1405,675]});
-Object.assign(imageSizes,{"supplement-final-wordmark": [1405, 781], "supplement-final-chess": [1536, 1536], "supplement-final-jersey": [1536, 1920], "supplement-final-sofa": [960, 768], "supplement-final-stickers": [1077, 1350], "supplement-final-keychain": [2214, 2767], "supplement-final-waiting": [2160, 2700]});
+Object.assign(imageSizes,{"supplement-final-wordmark": [1405, 781], "supplement-final-jersey": [1536, 1920], "supplement-final-stickers": [1077, 1350], "supplement-final-keychain": [2214, 2767]});
 imageSizes["thumb-dubrovnik-gesture"]=[1600,1000];
 imageSizes["thumb-vogue-summer-hq"]=[2400,1500];imageSizes["vogue-summer-paper-hq"]=[3000,3750];imageSizes["vogue-summer-red-hq"]=[3000,3750];imageSizes["vogue-summer-yellow-hq"]=[2812, 3750];
 imageSizes['mammii-treatment-desktop']=[1440,1074];imageSizes['mammii-treatment-mobile']=[375,814];
 const featuredMedia = {
  'one618':{thumb:'one618',alt:'Sculptural tripod structure in cool blue light'},
  'mammii':{thumb:'mammii',alt:'Sculptural gold jewellery in light and shadow'},
- 'supplement-works':{thumb:'supplement-new-photo',alt:'Supplement Works original photograph and socks detail with white outline Supplement Crespo lettering and lime brand strip'},
+ 'supplement-works':{thumb:'supplement-legs',alt:'Three pairs of legs in Supplement colour-block socks, seated in a waiting room'},
  'pet-pak':{thumb:'pet-pak-screen',video:'pet-pak-presentation.mp4',alt:'Pet Pak presentation loop within a small screen'},
  'skyn':{thumb:'skyn-hand',alt:'A hand and suspended droplets in cool blue light'},
  'klisab':{thumb:'klisab'},'vogue-adria':{thumb:'vogue-summer-hq',alt:'Amber perfume photograph assembled from fragments on a warm red surface'},
