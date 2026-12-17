@@ -51,7 +51,7 @@ function contact(){return `<section class="contact" id="contact"><p class="eyebr
 imageSizes["thumb-skyn-hand"]=[2000,1250];imageSizes["thumb-culture-red"]=[1467,917];
 imageSizes["thumb-supplement-matches"]=[916,880];
 imageSizes["thumb-pet-pak-screen"]=[1600,1000];
-imageSizes["thumb-supplement-legs"]=[1080,675];
+imageSizes["thumb-supplement-legs"]=[1600,1000];
 Object.assign(imageSizes,{"supplement-final-poster-names": [1389, 1740], "supplement-final-poster-blue": [1389, 1740]});
 Object.assign(imageSizes,{"supplement-final-lollipop": [1405, 903], "supplement-final-lift": [2096, 2619], "supplement-final-matchbox": [2096, 2619]});
 Object.assign(imageSizes,{"supplement-palette-final":[1405,675]});
