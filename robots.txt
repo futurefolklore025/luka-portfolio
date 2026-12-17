@@ -1,0 +1,14 @@
+# HTML remains crawlable so Google can read the noindex directive.
+User-agent: Googlebot
+Allow: /
+Disallow: /assets/
+Disallow: /trial-media/
+
+User-agent: Googlebot-Image
+Disallow: /
+
+User-agent: Googlebot-Video
+Disallow: /
+
+User-agent: *
+Allow: /

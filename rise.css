@@ -1,0 +1,44 @@
+@font-face{font-family:Instrument;src:url('assets/fonts/InstrumentSans-Variable.ttf') format('truetype');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#1d1e1b;font:17px/1.4 Instrument,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}a:focus-visible,button:focus-visible,.stage:focus-visible{outline:2px solid #222;outline-offset:4px}header{display:flex;justify-content:space-between;padding:20px 24px;border-bottom:1px solid #ddd;font-size:16px}.intro{padding:48px 24px 35px;display:grid;grid-template-columns:1fr 2fr;gap:12px 30px}.intro p{margin:0;font-size:15px}.intro h1{font-size:clamp(44px,6.2vw,92px);font-weight:400;line-height:1;letter-spacing:-.06em;margin:0}.intro .lead{grid-column:2;max-width:400px;color:#686963;font-size:17px}.stage{width:100%;aspect-ratio:16/10;max-height:76svh;position:relative;overflow:hidden;background:#fff;isolation:isolate;touch-action:pan-y}.shot{position:absolute;inset:0;opacity:0;overflow:hidden;pointer-events:none;background:#fff}.shot.active,.shot.departing,.shot.arriving{opacity:1}.shot.active{z-index:2}.shot.arriving{z-index:3}.shot.departing{z-index:1}.shot img,.shot video{display:block;width:100%;height:100%;object-fit:cover}.shot.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shot.pair img{min-width:0;object-position:center}.shot.type{display:flex;flex-direction:column;justify-content:center;padding:5vw;background:#fff}.shot.type p{font-size:clamp(38px,7vw,110px);letter-spacing:-.06em;line-height:1.04;margin:0}.shot.type span{margin-top:30px;font-size:clamp(14px,1.5vw,22px)}.transport{display:flex;align-items:start;justify-content:space-between;gap:20px;padding:18px 24px 8px;min-height:77px}.caption{display:flex;flex-direction:column;gap:4px;font-size:18px}#project-type{color:#686963;font-size:14px}.buttons{display:flex;gap:18px}.buttons button{background:none;border:0;border-bottom:1px solid #aaa;padding:4px 0;min-height:44px;font-size:14px}.timeline{display:flex;gap:6px;padding:0 24px 12px}.timeline button{flex:1;min-width:0;height:32px;padding:14px 0;border:0;background:none;position:relative}.timeline button:before,.timeline button:after{content:'';position:absolute;left:0;right:0;height:2px;top:15px;background:#ddd}.timeline button:after{background:#242522;transform:scaleX(0);transform-origin:left}.timeline button.past:after{transform:scaleX(1)}.timeline button.current:after{transform:scaleX(var(--progress,0))}.end{padding:65px 24px 90px}.end p{font-size:clamp(24px,3vw,44px);max-width:750px;letter-spacing:-.035em;margin:0 0 25px}.end a{border-bottom:1px solid;padding-bottom:5px;font-size:16px}footer{margin:0 24px;padding:22px 0 35px;border-top:1px solid #ddd;display:flex;justify-content:space-between;font-size:14px;color:#686963}
+@media(max-width:600px){header{padding:16px}.intro{display:block;padding:36px 16px 27px}.intro>p:first-child{margin-bottom:20px;font-size:14px}.intro h1{font-size:48px;margin-bottom:16px}.intro .lead{font-size:16px;max-width:310px}.stage{aspect-ratio:16/10;max-height:none}.shot.pair{gap:4px}.transport{padding:14px 16px 4px;display:block;min-height:115px}.caption{font-size:18px}.buttons{justify-content:flex-end;gap:25px;margin-top:3px}.timeline{padding:0 16px 5px;gap:5px}.end{padding:40px 16px 60px}.end p{font-size:29px}footer{margin:0 16px;gap:20px}footer span:last-child{text-align:right;max-width:160px}.shot.type{padding:6vw}.shot.type p{font-size:38px}.shot.type span{margin-top:12px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.shot{will-change:auto}}
+
+/* Existing DIP N DRIP composition: image and original phone mockup. */
+.shot.pair.dip-scene{grid-template-columns:1.05fr 1fr;gap:0;background:#d9d2ed}.dip-scene img:first-child{object-position:center}.dip-scene img:last-child{object-fit:contain;background:#d9d2ed}
+
+/* Source-era process, not a second gallery of project covers. */
+.reel .process-collage>img:first-child{object-position:center 55%}
+.reel .process-collage>img:last-child{position:absolute;left:4%;bottom:5%;width:70%;height:auto;max-height:34%;object-fit:contain;background:#ddd}
+.reel .shot picture{display:block;width:100%;height:100%}
+.reel .process-board{background:#ebebeb}
+.reel .process-board img{object-fit:cover;object-position:center}
+.reel .process-comparison{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#fff}
+.reel .process-comparison figure{position:relative;margin:0;min-width:0;min-height:0;overflow:hidden}
+.reel .process-comparison img{object-fit:cover}
+.reel .process-comparison figcaption{position:absolute;bottom:14px;left:14px;padding:5px 8px;background:#fff;color:#151515;font-size:14px;margin:0;line-height:1.2}
+@media(max-width:600px){.reel .process-collage>img:first-child{object-position:center 53%}.reel .process-collage>img:last-child{left:4%;bottom:5%;width:84%;max-height:38%}.reel .process-comparison figcaption{left:8px;bottom:8px;font-size:14px;padding:4px 5px}.rise-overview .transport{min-height:88px}.rise-overview #project-type{max-width:290px}}
+
+.reel .process-storyboard{background:#fff}.reel .process-storyboard img{object-fit:contain}
+
+/* Original Flabbergast red cut-out proposal: source stills, not final campaign film. */
+.reel .process-red-study{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#fff}
+.reel .process-red-study img{min-width:0;object-fit:cover;object-position:center 60%}
+
+/* V17: warm / cool balance and aligned source review, with native image crops. */
+.reel .process-pair,.reel .process-dip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:4px}
+.reel .process-pair img,.reel .process-dip img,.reel .process-red-study img{min-height:0;min-width:0}
+.reel .process-dip{gap:0;background:#d9d2ed;grid-template-columns:1.05fr 1fr}
+.reel .process-dip img:last-child{object-fit:contain;background:#d9d2ed}
+.reel .process-red-study{grid-template-rows:minmax(0,1fr)}
+.reel .process-collage>img:nth-child(2){position:absolute;left:4%;bottom:5%;width:70%;height:auto;max-height:34%;object-fit:contain;background:#ddd}
+.reel .process-collage>.study-result{position:absolute;inset:0;left:0;bottom:auto;width:100%;height:100%;max-height:none;object-fit:cover;background:#fff;opacity:0}
+.reel .process-review>.review-before{position:absolute;inset:0}
+.reel .process-review img,.reel .review-before svg{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.reel .process-review .review-before{will-change:opacity}
+@media(max-width:600px){.reel .process-collage>img:nth-child(2){width:84%;max-height:38%}.reel .process-collage>.study-result{width:100%;max-height:none}.rise-overview .transport{min-height:105px}}
+@media(prefers-reduced-motion:reduce){.reel .process-review .review-before{will-change:auto}}
+
+/* Video fallback stays in the same frame until an actual decoded frame arrives. */
+.shot.arriving,.shot.departing{will-change:transform}
+.shot .reel-poster{position:absolute;inset:0;z-index:1;pointer-events:none}
+.shot.video-ready .reel-poster{opacity:0}
