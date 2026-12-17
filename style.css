@@ -541,6 +541,7 @@ body{font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-optical-sizin
 
 /* V57: native SKYN motion retains the source frame, with the established case widths. */
 .case-route[data-project="skyn"] #case-digital .case-film{max-width:1100px;margin:0 auto}
+@media(min-width:601px){.case-route[data-project="skyn"] #case-digital .case-film{width:100%}}
 .case-route[data-project="skyn"] #case-mobile .case-film{max-width:620px;margin:0 auto}
 .case-route[data-project="skyn"] .case-film video{width:100%;height:auto;max-height:none;object-fit:contain;background:transparent}
 .case-route[data-project="skyn"] .case-film figcaption{margin:12px 0 0}
